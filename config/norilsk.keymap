@@ -33,14 +33,14 @@
                 &kp F1       &kp F2    &kp F3       &kp F4       &kp F5     &kp F6
                 &kp F7       &kp F8    &kp F9       &kp F10      &kp F11    &kp F12
 
-                &bt BT_SEL 0 &trans    &trans       &kp LC(RIGHT) &kp END   &trans      &kp PG_UP
+                &bt BT_SEL 0 &trans    &trans       &kp LC(RIGHT) &kp END   &msc SCRL_UP      &kp PG_UP
                 &trans       &trans    &trans       &trans       &trans     &trans      &bt BT_CLR
 
-                &bt BT_SEL 1 &trans    &kp HOME     &trans       &trans     &trans      &kp PG_DN
+                &bt BT_SEL 1 &trans    &kp HOME     &trans       &mmv MOVE_UP &msc SCRL_DOWN  &kp PG_DN
                 &kp LEFT     &kp DOWN  &kp UP       &kp RIGHT    &kp K_APP  &trans      &trans
 
-                &bt BT_SEL 2 &trans    &trans       &trans       &trans     &trans      &kp LC(LEFT)
-                &trans       &trans    &trans       &trans       &trans     &trans      &trans
+                &bt BT_SEL 2 &trans    &trans       &mmv MOVE_LEFT &mmv MOVE_DOWN &mmv MOVE_RIGHT &kp LC(LEFT)
+                &mkp MB1     &mkp MB2  &mkp MB3     &trans       &trans     &trans      &trans
 
                 &trans       &trans    &trans       &trans
                 &trans       &trans    &mo 1        &trans
